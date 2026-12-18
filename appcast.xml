@@ -6,5 +6,24 @@
     <description>Updates for JUJU App Purge (direct download, beta).</description>
     <language>en</language>
     <!-- ITEMS -->
+    <item>
+      <title>Version 0.9.0 (20)</title>
+      <pubDate>Fri, 18 Dec 2026 23:18:53 GMT</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>First test release</h3>
+<ul>
+<li>Lists every app on your Mac with its size, install date, last use, maker and country, and sorts by any column.</li>
+<li>Since last cleanup and per-project views show what was added, so you can clear out after a job.</li>
+<li>Review before anything moves: each app and everything it left behind, with protected apps kept safe. History can put it all back.</li>
+<li>Leftovers, duplicates, plug-ins and local AI models, with what each really frees.</li>
+<li>A new look shared with JUJU Keep Up: the room behind the window, frosted panels, and a sidebar you can widen.</li>
+<li>App Purge now updates itself: App menu ▸ Check for App Purge Updates…</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-App-Purge/releases/download/v0.9.0-20/JUJU-App-Purge-0.9.0-20.zip" type="application/octet-stream" sparkle:edSignature="EmrgNp9t27e6aPNi2ZUYBYn/JcBOgLE4SifBir62qlGy2/pFxRywqXwwDuZhzPGdWxb6qE0clzJNkzYzT9AZCg==" length="8588149"/>
+    </item>
   </channel>
 </rss>
