@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>JUJU App Purge</title>
+    <link>https://github.com/mikeparsonstv-rgb/JUJU-App-Purge</link>
+    <description>Updates for JUJU App Purge (direct download, beta).</description>
+    <language>en</language>
+    <!-- ITEMS -->
+  </channel>
+</rss>
