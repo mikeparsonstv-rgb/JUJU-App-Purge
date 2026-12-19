@@ -7,6 +7,21 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
+      <title>Version 0.9.1 (21)</title>
+      <pubDate>Sat, 19 Dec 2026 00:02:00 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>New</h3>
+<ul>
+<li>**Removal Report as a PDF**, in the same style as JUJU Keep Up&#x27;s reports. History ▸ Export report ▸ PDF… saves an A4 report of one removal: the outcome, what went to the Trash and was checked there, what&#x27;s still there to put back, what was kept and why, what was left alone because other apps use it, and how to get each app back. It opens in Preview when it&#x27;s saved.</li>
+<li>CSV and JSON exports are unchanged.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-App-Purge/releases/download/v0.9.1-21/JUJU-App-Purge-0.9.1-21.zip" type="application/octet-stream" sparkle:edSignature="ZnPZWRScIpj0vfcAiKjneFbwF9ZLAG867OlsDyOvAsnjinmqPjHlYTLLzUoyn408Aowe91NOAIkDL8XF0RnoBA==" length="8680571"/>
+    </item>
+    <item>
       <title>Version 0.9.0 (20)</title>
       <pubDate>Fri, 18 Dec 2026 23:18:53 GMT</pubDate>
       <sparkle:version>20</sparkle:version>
